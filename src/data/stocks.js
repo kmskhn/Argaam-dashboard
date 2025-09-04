@@ -5,7 +5,6 @@ export const stocks = [
   { id: 4, name: "SULAIMAN AL", price: "243.4", change: "+1.30", percent: "+0.54%" },
   { id: 5, name: "RIBL", price: "26.02", change: "+0.04", percent: "+0.15%" },
 
-  // more dummy data
   { id: 6, name: "STC", price: "44.20", change: "+0.30", percent: "+0.68%" },
   { id: 7, name: "AL RAJHI", price: "92.10", change: "-0.40", percent: "-0.43%" },
   { id: 8, name: "ARAMCO", price: "33.15", change: "+0.10", percent: "+0.30%" },

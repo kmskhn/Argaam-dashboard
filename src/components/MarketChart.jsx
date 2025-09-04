@@ -70,7 +70,6 @@ export default function MarketChart() {
 
   return (
     <div className="bg-white p-4 rounded-xl shadow-md">
-      {/* HEADER */}
       <div className="flex justify-between items-center mb-2">
         <h3 className="font-semibold">Saudi Arabia (Tadawul)</h3>
         <span className="text-sm text-gray-500">
@@ -78,7 +77,6 @@ export default function MarketChart() {
         </span>
       </div>
 
-      {/* TABS */}
       <div className="flex gap-4 mb-4 border-b">
         {["TASI", "NOMU", "MT30"].map((tab) => (
           <button
@@ -95,7 +93,6 @@ export default function MarketChart() {
         ))}
       </div>
 
-      {/* INDEX VALUE */}
       <div className="flex items-center gap-2 mb-4">
         <span className="text-xl font-semibold">{value}</span>
         <span className={`${color} text-sm`}>
@@ -103,7 +100,6 @@ export default function MarketChart() {
         </span>
       </div>
 
-      {/* TIME RANGE ROW with Active State */}
       <div className="flex gap-3 mt-4 text-sm text-gray-500 mb-5">
         {ranges.map((range) => (
           <button
@@ -120,7 +116,6 @@ export default function MarketChart() {
         ))}
       </div>
 
-      {/* CHART */}
       <ResponsiveContainer width="100%" height={250}>
         <LineChart data={data}>
           <XAxis dataKey="time" />
@@ -134,23 +129,6 @@ export default function MarketChart() {
           />
         </LineChart>
       </ResponsiveContainer>
-
-      {/* <div className="flex items-center justify-between mt-4 text-sm">
-        {Object.keys(chartData).map((key) => {
-          const item = chartData[key];
-          const positive = item.change >= 0;
-          return (
-            <div key={key} className="flex items-center gap-2">
-              <span className="font-medium text-orange-600">{key}</span>
-              <span>{item.value.toLocaleString()}</span>
-              <span className={positive ? "text-green-600" : "text-red-600"}>
-                {positive ? "▲" : "▼"} {Math.abs(item.change)} (
-                {item.percent})
-              </span>
-            </div>
-          );
-        })}
-      </div> */}
     </div>
   );
 }
